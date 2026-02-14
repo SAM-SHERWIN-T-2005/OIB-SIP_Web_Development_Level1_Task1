@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NEXA One – Smartphone Landing Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: #0f1115;
+            color: #eaeaea;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 50px;
+            font-weight: bold;
+            color: #00d1b2;
+        }
+
+        nav a {
+            margin-left: 25px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        nav a:hover {
+            opacity: 1;
+        }
+
+        .hero {
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            opacity: 0.85;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #00d1b2;
+            color: #000;
+            padding: 12px 26px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .hero-image {
+            width: 280px;
+            height: 450px;
+            background: linear-gradient(145deg, #222, #111);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+
+        }
+
+        .section {
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .section:nth-child(even) {
+            flex-direction: row-reverse;
+            background-color: #14171c;
+        }
+
+        .section img,
+        .mock-box {
+            width: 320px;
+            height: 220px;
+            background: #1e2229;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+        }
+
+        .section-text h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .section-text p {
+            font-size: 15px;
+            opacity: 0.8;
+        }
+
+        .features {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 34px;
+            margin-bottom: 50px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background-color: #14171c;
+            padding: 30px;
+            border-radius: 18px;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            opacity: 0.75;
+        }
+
+        .stats {
+            padding: 80px 8%;
+            background-color: #101318;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .stat h3 {
+            font-size: 40px;
+            color: #00d1b2;
+        }
+
+        .stat p {
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        footer {
+            padding: 40px 8%;
+            text-align: center;
+            font-size: 13px;
+            opacity: 0.6;
+        }
+
+        @media (max-width: 700px) {
+            .hero, .section {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">VORTEX</div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>The phone that just feels right</h1>
+            <p>
+                Meet the all-new VORTEX. Crafted for speed, clarity, and
+                everyday comfort — powered by next-generation mobile
+                technology.
+            </p>
+            <a href="C:\Users\hp\OneDrive\Desktop\Landing Page\landing page buy.html" class="btn">Buy NEXA One</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="hero.jpeg" style="width:240px;height: 410px;border-radius: 20px;">
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="mock-box"><img src="camera.jpeg"></div>
+        <div class="section-text">
+            <h2>Capture life in stunning detail</h2>
+            <p>
+                A 108MP AI camera system designed to perform in any light,
+                delivering sharp photos and cinematic videos every time.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="mock-box"><img src="display.jpeg"></div>
+        <div class="section-text">
+            <h2>One tap to a smoother experience</h2>
+            <p>
+                Enjoy a 120Hz AMOLED display that makes scrolling, gaming,
+                and streaming feel incredibly fluid and responsive.
+            </p>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>Designed for modern life</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Powerful Performance</h3>
+                <p>Next-gen processor built for multitasking and gaming.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>All-day Battery</h3>
+                <p>5000mAh battery with ultra-fast charging support.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Premium Design</h3>
+                <p>Sleek metal frame with a comfortable in-hand feel.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat">
+            <h3>120Hz</h3>
+            <p>Refresh Rate</p>
+        </div>
+
+        <div class="stat">
+            <h3>108MP</h3>
+            <p>AI Camera</p>
+        </div>
+
+        <div class="stat">
+            <h3>5000mAh</h3>
+            <p>Battery</p>
+        </div>
+    </section>
+
+    <footer>
+        Created by Sam Sherwin | Powered by HTML and CSS
+    </footer>
+
+</body>
+</html>
